@@ -1,0 +1,1 @@
+ I gave all the Conditions what are required.Age should be a number between 1 and 120. Gender must be selected, and email should be in a valid format. If any input is invalid, an error message appears and the form won’t submit.And my additional one is I did a validation.
