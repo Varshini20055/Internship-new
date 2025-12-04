@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Home</title>
+</head>
+<body>
+<center>
+  <h1>Welcome</h1>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About Me</a> |
+    <a href="form.html">Modify Details</a>
+  </nav>
+
+  <h2>Personal Details</h2>
+
+  <table border="1" cellpadding="10" cellspacing="0" style="border-collapse: collapse;">
+    <tr><th>Field</th><th>Details</th></tr>
+    <tr><td>Name</td><td id="name">Varshini</td></tr>
+    <tr><td>Age</td><td id="age">20</td></tr>
+    <tr><td>Gender</td><td id="gender">Female</td></tr>
+    <tr><td>College</td><td>National Engineering College</td></tr>
+    <tr><td>Course</td><td>B.Tech Information Technology</td></tr>
+    <tr><td>Email</td><td id="email">varshini@gmail.com</td></tr>
+  </table>
+</center>
+
+<script>
+window.onload = function() {
+  const name = localStorage.getItem('name');
+  const age = localStorage.getItem('age');
+  const gender = localStorage.getItem('gender');
+  const email = localStorage.getItem('email');
+
+  if(name) document.getElementById('name').textContent = name;
+  if(age) document.getElementById('age').textContent = age;
+  if(gender) document.getElementById('gender').textContent = gender;
+  if(email) document.getElementById('email').textContent = email;
+}
+</script>
+
+</body>
+</html>
+
+
